@@ -1,0 +1,195 @@
+export const products = [
+  {
+    id: "aura-horizon",
+    name: "AURA Horizon",
+    tagline: "Wireless Spatial Studio Headphones with Custom Planar Magnetic Drivers",
+    category: "Over-Ear",
+    price: 399.0,
+    originalPrice: 449.0,
+    rating: 4.9,
+    reviewCount: 128,
+    badge: "Bestseller",
+    description:
+      "Crafted from aerospace-grade aluminum, hand-stitched lambskin memory foam, and custom 50mm planar magnetic transducers. Experience studio-grade acoustic clarity, customizable active noise cancellation, and spatial audio with 45 hours of playback.",
+    colors: [
+      { name: "Obsidian Black", hex: "#121216" },
+      { name: "Titanium Silver", hex: "#d4d4d8" },
+      { name: "Sand Dune", hex: "#d6c7b2" },
+    ],
+    specs: {
+      "Acoustic Driver": "50mm Planar Magnetic Custom Neodymium",
+      "Frequency Response": "5 Hz – 48,000 Hz",
+      "Battery Life": "45 Hours (Fast charge: 15 min = 6 hrs)",
+      "Wireless Protocol": "Bluetooth 5.4 with LDAC & aptX Lossless",
+      "Noise Cancellation": "Triple-Microphone Hybrid Adaptive ANC",
+      Weight: "285 grams",
+    },
+    images: [
+      "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1583394838336-acd977736f90?auto=format&fit=crop&w=900&q=80",
+    ],
+    inStock: true,
+  },
+  {
+    id: "aura-clarity-pro",
+    name: "AURA Clarity Pro",
+    tagline: "True Wireless Noise-Cancelling Earbuds with Dual Hybrid Drivers",
+    category: "In-Ear",
+    price: 249.0,
+    originalPrice: 289.0,
+    rating: 4.8,
+    reviewCount: 94,
+    badge: "Staff Pick",
+    description:
+      "Ultra-compact precision acoustics engineered for daily movement. Featuring dual balanced armature drivers for pristine highs and resonant lows, IPX7 water resistance, and a ceramic charging case.",
+    colors: [
+      { name: "Obsidian Black", hex: "#121216" },
+      { name: "Ceramic White", hex: "#f4f4f5" },
+      { name: "Deep Indigo", hex: "#272738" },
+    ],
+    specs: {
+      "Acoustic Driver": "Dual Hybrid Armature + 10mm Beryllium Woofer",
+      "Frequency Response": "10 Hz – 40,000 Hz",
+      "Battery Life": "8.5 hrs + 24 hrs in Qi wireless case",
+      "Water Resistance": "IPX7 Submersible sweat-proof",
+      "Gaming Latency": "38ms Ultra-low latency mode",
+      Weight: "5.4 grams per earbud",
+    },
+    images: [
+      "https://images.unsplash.com/photo-1590658268037-6bf12165a8df?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1572536147248-ac59a8abfa4b?auto=format&fit=crop&w=900&q=80",
+    ],
+    inStock: true,
+  },
+  {
+    id: "aura-zenith-dac",
+    name: "AURA Zenith DAC",
+    tagline: "Desktop Reference DAC & Balanced Headphone Amplifier",
+    category: "Hi-Fi & DAC",
+    price: 549.0,
+    originalPrice: 599.0,
+    rating: 5.0,
+    reviewCount: 62,
+    badge: "Audiophile Grade",
+    description:
+      "The pinnacle of desktop digital-to-analog conversion. Dual ESS SABRE 9038PRO chips deliver zero harmonic distortion, native DSD512 decoding, and 4,000mW of clean balanced amplification for demanding planar headphones.",
+    colors: [
+      { name: "Titanium Silver", hex: "#a1a1aa" },
+      { name: "Matte Obsidian", hex: "#18181b" },
+    ],
+    specs: {
+      "DAC Architecture": "Dual ESS SABRE ES9038PRO in Mono Mode",
+      Resolution: "Up to 32-bit/768kHz PCM & Native DSD512",
+      "Output Power": "4,000mW @ 32Ω Balanced / 1,200mW SE",
+      Outputs: "4.4mm Pentaconn, 4-Pin XLR, 6.35mm Single-Ended",
+      Inputs: "USB-C XMOS XU316, Optical Toslink, Coaxial, Bluetooth LDAC",
+      THD: "< 0.00005% (-126 dB)",
+    },
+    images: [
+      "https://images.unsplash.com/photo-1546435770-a3e426bf472b?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1511379938547-c1f69419868d?auto=format&fit=crop&w=900&q=80",
+    ],
+    inStock: true,
+  },
+  {
+    id: "aura-monolith",
+    name: "AURA Monolith Monitors",
+    tagline: "Active Reference Nearfield Studio Monitors (Matched Pair)",
+    category: "Studio Monitors",
+    price: 799.0,
+    originalPrice: 899.0,
+    rating: 4.9,
+    reviewCount: 43,
+    badge: "Studio Flagship",
+    description:
+      "Crafted for critical mixing, mastering, and uncompromising music reproduction. Featuring 6.5\" woven carbon-fiber woofers and custom waveguides driven by 160W of Class-D bi-amplification per channel.",
+    colors: [
+      { name: "Charcoal Ash", hex: "#27272a" },
+      { name: "Natural Walnut", hex: "#5c4033" },
+    ],
+    specs: {
+      Woofer: "6.5\" Woven Carbon-Fiber Cone with Aluminum Phase Plug",
+      Tweeter: "1\" Low-Resonance Silk Dome Waveguide",
+      Amplifier: "160W Bi-Amped Class-D per Speaker (100W LF + 60W HF)",
+      "Frequency Response": "38 Hz – 24,000 Hz (±2 dB)",
+      Inputs: "Balanced XLR, Balanced 1/4\" TRS, Optical Digital",
+      DSP: "Integrated Room Boundary & Acoustic Space DSP Switches",
+    },
+    images: [
+      "https://images.unsplash.com/photo-1545454675-3531b543be5d?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1519671482749-fd09be7ccebf?auto=format&fit=crop&w=900&q=80",
+    ],
+    inStock: true,
+  },
+  {
+    id: "aura-pulse-speaker",
+    name: "AURA Pulse Speaker",
+    tagline: "Portable 360° Spatial Acoustic Speaker with Ambient Glow",
+    category: "Portable",
+    price: 189.0,
+    originalPrice: 219.0,
+    rating: 4.7,
+    reviewCount: 81,
+    badge: "New Release",
+    description:
+      "Immersive omnidirectional sound in a weather-sealed cylindrical chassis. 4 neodymium drivers, dual opposing passive radiators, and an IP67 waterproof rating make it the ultimate acoustic companion anywhere.",
+    colors: [
+      { name: "Obsidian Black", hex: "#121216" },
+      { name: "Sage Mist", hex: "#78866b" },
+      { name: "Terracotta", hex: "#a0522d" },
+    ],
+    specs: {
+      Transducers: "4x Neodymium Full-Range + 2x Passive Radiators",
+      "Sound Dispersion": "360-Degree True Spatial Acoustic Field",
+      "Battery Life": "20 Hours with Fast USB-C Reverse Charging",
+      "Ingress Protection": "IP67 Dust-tight & Waterproof Submersible",
+      Weight: "740 grams",
+    },
+    images: [
+      "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=900&q=80",
+    ],
+    inStock: true,
+  },
+  {
+    id: "aura-obsidian-cable",
+    name: "AURA Obsidian Interconnect",
+    tagline: "8-Core Monocrystalline OCC Silver-Plated Modular Headphone Cable",
+    category: "Accessories",
+    price: 120.0,
+    originalPrice: 150.0,
+    rating: 4.9,
+    reviewCount: 55,
+    badge: "Essential",
+    description:
+      "Handcrafted 8-core monocrystalline OCC silver-plated copper cable with interchangeable 3.5mm, 2.5mm, and 4.4mm gold-plated termination plugs. Eliminates microphonics and preserves pure signal transparency.",
+    colors: [
+      { name: "Obsidian Braided", hex: "#27272a" },
+      { name: "Silver Plated", hex: "#e4e4e7" },
+    ],
+    specs: {
+      Conductor: "8-Core Monocrystalline OCC Silver-Plated Copper (7N Purity)",
+      Connectors: "Interchangeable 3.5mm SE, 2.5mm Balanced, 4.4mm Pentaconn",
+      Headphone: "Universal 2-Pin 0.78mm / MMCX Modular Adapters",
+      Length: "1.25 meters (4.1 feet)",
+      Jacket: "Ultra-Flexible Acoustic Damping Fabric Braid",
+    },
+    images: [
+      "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?auto=format&fit=crop&w=900&q=80",
+    ],
+    inStock: true,
+  },
+];
+
+export const currencies = {
+  USD: { symbol: "$", rate: 1.0, label: "USD ($)" },
+  EUR: { symbol: "€", rate: 0.92, label: "EUR (€)" },
+  GBP: { symbol: "£", rate: 0.79, label: "GBP (£)" },
+  CAD: { symbol: "CA$", rate: 1.38, label: "CAD ($)" },
+};
+
+export const promoCodes = {
+  UPWORK20: { discount: 0.2, label: "20% Upwork Client Discount" },
+  STUDENT10: { discount: 0.1, label: "10% Engineering Student Discount" },
+  FREESHIP: { freeShipping: true, label: "Complimentary Express Shipping" },
+};
